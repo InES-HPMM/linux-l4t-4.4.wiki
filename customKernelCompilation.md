@@ -8,8 +8,8 @@ It is necessary to replace the Kernel, Modules and device tree with those from t
 The pre-built Kernel image contains the Linux Kernel (`/boot/...`), the Device Tree (`/...` or `/boot/...`) and the modules (`/lib/modules/...`). Note that flashing the device is still necessary.
 
 For 28.1 branch:
-* [TX1 Kernel (g878fbe7)](https://drive.switch.ch/index.php/s/HXzr1NfkEbqQWPX)
-* [TX2 Kernel (g878fbe7)](https://drive.switch.ch/index.php/s/d18AeSp6yi6xKG2)
+* [TX1 Kernel (g878fbe7)](https://github.com/InES-HPMM/linux-l4t-4.4/releases/download/l4t-r28.1/l4t_r28_1_kernel_tx1_g878fbe7.tar.gz)
+* [TX2 Kernel (g878fbe7)](https://github.com/InES-HPMM/linux-l4t-4.4/releases/download/l4t-r28.1/l4t_r28_1_kernel_tx2_g878fbe7.tar.gz)
 
 For 28.2.1 branch:
 * TX1 Kernel: Not available
